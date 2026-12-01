@@ -27,6 +27,7 @@
 .ig-stat.c0 { --c:#29d3e8; } .ig-stat.c1 { --c:#ffb340; } .ig-stat.c2 { --c:#ff6b8b; } .ig-stat.c3 { --c:#6ee07a; } .ig-stat.c4 { --c:#b08cff; } .ig-stat.c5 { --c:#5aa9ff; }
 .ig-stat b { font-size:clamp(40px,11vw,68px); color:var(--c); line-height:1.05; font-weight:900; font-variant-numeric:tabular-nums; letter-spacing:-.02em; word-break:keep-all; }
 .ig-stat b.lg { font-size:clamp(22px,6vw,44px); white-space:nowrap; }
+.ig-stat b.xl { font-size:clamp(18px,4.6vw,30px); white-space:nowrap; }
 .ig-stat i { font-style:normal; font-size:20px; color:var(--tx); font-weight:800; }
 .ig-stat span { font-size:15px; color:var(--mut); line-height:1.35; }
 .ig-stat.must { border-color:var(--c); box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 22%,transparent), 0 12px 30px color-mix(in srgb,var(--c) 18%,transparent); }
